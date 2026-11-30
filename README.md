@@ -1,7 +1,7 @@
 Team
 - Name: Gedion Calapati | GitHub: grcalapati | Role: Product Owner (does not code)
 - Name: Rodic Samonte | GitHub: samonterodic5-cpu | Role: QA / Scrum Master
-- Name: Gabriel Ryan Macarasig | GitHub:  | Role: QA / Scrum Master
+- Name: Gabriel Ryan Macarasig | GitHub: gabmacarasig-commits | Role: QA / Scrum Master
 - Name: Clarisse Jastine Dayrit | GitHub: honeydew0824 | Role: Frontend Developer
 - Name: Marc Julian Asi Marcelo | GitHub: AsiMarcelo | Role: Backend Developer
 # Costume Club Homepage
@@ -19,8 +19,8 @@ PHP is the programming language this site is written in. You need it installed o
 | Name | GitHub | Role |
 | --- | --- | --- |
 | Gedion Calapati | grcalapati | Product Owner (does not code) |
-| Rodic Samonte | _to be added_ | QA / Scrum Master |
-| Gabriel Ryan Macarasig | _to be added_ | QA / Scrum Master |
+| Rodic Samonte | samonterodic5-cpu| QA / Scrum Master |
+| Gabriel Ryan Macarasig | gabmacarasig-commits | QA / Scrum Master |
 | Clarisse Jastine Dayrit | honeydew0824 | Frontend Developer |
 | Marc Julian Asi Marcelo | AsiMarcelo | Backend Developer |
 
