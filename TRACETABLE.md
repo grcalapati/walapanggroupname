@@ -1,4 +1,4 @@
-#TRACEABILITY TABLE
+# TRACEABILITY TABLE
 
 | Browse Products |   US-01   | Given the customer is viewing the product catalog, when the customer selects a specific category, then the website displays only the products that belong to the selected category. |
 | --- | --- | --- |
