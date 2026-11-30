@@ -1,3 +1,9 @@
+Team
+- Name: Gedion Calapati | GitHub: grcalapati | Role: Product Owner (does not code)
+- Name: Rodic Samonte | GitHub: samonterodic5-cpu | Role: QA / Scrum Master
+- Name: Gabriel Ryan Macarasig | GitHub:  | Role: QA / Scrum Master
+- Name: Clarisse Jastine Dayrit | GitHub: honeydew0824 | Role: Frontend Developer
+- Name: Marc Julian Asi Marcelo | GitHub: AsiMarcelo | Role: Backend Developer
 # Costume Club Homepage
 
 A single-page homepage for the Costume Club, built with plain PHP. No frameworks or extra tools are needed yet.
